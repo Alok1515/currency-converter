@@ -18,7 +18,7 @@ function updateRate() {
         exchangeRateEle.innerText = `1 ${currencyFirstEle.value} = 
         ${rate + " " + currencySecondEle.value}`
 
-        worthSecondEle.value = (worthFirstEle.value * rate)
+        worthSecondEle.value = (worthFirstEle.value * rate).toFixed
     })
 }
 
